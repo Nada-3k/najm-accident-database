@@ -1,0 +1,6 @@
+*.log
+*.bkp
+.$*
+
+.DS_Store
+Thumbs.db
